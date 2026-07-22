@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**HIBERMAHI/HIBERMAHI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Magezi Sumayyah Hiber
 
-Here are some ideas to get you started:
+I'm a Software Engineering Graduate and aspiring Full Stack Software Engineer passionate about building web applications and continuously learning modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- React.js
+- Node.js
+- Express.js
+- PostgreSQL
+- MongoDB
+- CI/CD & DevOps
+
+### 💻 Tech Stack
+JavaScript • React • Node.js • Express • PostgreSQL • MongoDB • HTML • CSS • Git • GitHub
+
+### 🌱 Current Projects
+- 🎥 MiniTube
+- 🏪 Nyondo Stock Management System
+
+I'm always excited to learn, build, and collaborate on meaningful software projects.
